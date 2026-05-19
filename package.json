@@ -1,0 +1,9 @@
+{
+  "name": "claude-api-node",
+  "type": "module",
+  "scripts": { "start": "node index.js" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "express": "^4.18.0"
+  }
+}

@@ -1,0 +1,20 @@
+═══════════════════════════════════════════
+LEVIATÁN SYSTEM - MAPA DE RUTAS REALES
+Generado: Tue Feb 24 15:13:48 CST 2026
+═══════════════════════════════════════════
+BUSCADOR_DE_ORO: /data/data/com.termux/files/home/nucleus-core/buscador_oro.py
+BLOCKCHAIN_PY: /data/data/com.termux/files/home/electrum-source/electrum/blockchain.py
+BLOCKCHAIN_HEADERS:  (o ~/.electrum/blockchain_headers tras init)
+TAIGER_FORENSICS: ~/taiger_forensics.jsonl
+
+STACK:
+  Python: Python 3.12.12
+  Node: v25.3.0
+  Electrum: /data/data/com.termux/files/usr/bin/electrum
+
+COMANDOS DE INICIO:
+  1. bash ~/init_blockchain_headers.sh
+  2. node ~/LEVIATAN_SYSTEM/bin/hades_predator.js
+  3. python3 ~/TAIGER_CORE/modules/buscador_oro.py
+
+═══════════════════════════════════════════

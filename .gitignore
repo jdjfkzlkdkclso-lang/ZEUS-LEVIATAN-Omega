@@ -1,0 +1,8 @@
+*.key
+.env
+__pycache__/
+*.pyc
+logs/
+*.pid
+*_tmp.txt
+hunt_logs*/
